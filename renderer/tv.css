@@ -414,18 +414,18 @@ html, body { height: 100%; overflow: hidden; background: var(--bg); color: var(-
    الحل: min-height:0 + أعمدة نسبية 1fr (كل بطاقة ربع العرض بالضبط) + نسبة ثابتة. */
 .cards { display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr)) !important;   /* نسب متساوية — لا مقاسات ثابتة */
-  gap: 24px !important;                                          /* مسافات موحدة أفقياً وعمودياً */
-  width: min(920px, calc(100% - 80px)) !important;               /* متمركزة + هوامش آمنة من الجانبين */
+  gap: 18px !important;                                          /* مسافات موحدة أفقياً وعمودياً */
+  width: min(880px, calc(100% - 80px)) !important;               /* متمركزة + هوامش آمنة من الجانبين */
   margin: 0 auto !important;
   padding: 24px 0 !important;
   justify-content: center;
   align-content: center !important;                              /* الشبكة كلها في منتصف الشاشة */
   justify-items: stretch; }
-.tcard { aspect-ratio: 168 / 98; min-height: 0 !important; max-width: 100%;
-  border-radius: 15.5% / 26.5% !important;
+.tcard { aspect-ratio: 160 / 90; min-height: 0 !important; max-width: 100%;
+  border-radius: 14px !important;
   padding: 0 !important; border: none !important; background: #1A1A30 !important;
   overflow: hidden; position: relative; cursor: pointer; width: 100%;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, .5);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .45);
   transition: transform .18s cubic-bezier(.2,.8,.25,1), box-shadow .18s; }
 .tcard .tcard-img { position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: cover; display: block; border-radius: inherit;
@@ -445,7 +445,7 @@ html, body { height: 100%; overflow: hidden; background: var(--bg); color: var(-
 /* نوافذ أصغر: عمودان ثم عمود — دوما نسب متساوية بلا تداخل */
 @media (max-width: 900px) {
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    width: min(540px, calc(100% - 48px)) !important; gap: 20px !important; }
+    width: min(520px, calc(100% - 48px)) !important; gap: 16px !important; }
 }
 @media (max-width: 480px) {
   .cards { grid-template-columns: minmax(0, 1fr) !important;
